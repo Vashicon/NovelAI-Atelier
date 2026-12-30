@@ -1,6 +1,8 @@
 # NovelAI Atelier
 
-NovelAIのプロンプト編集や画像の生成条件の管理を支援する、Windows向けの無料アプリです。個人が開発した非公式ツールです。
+NovelAI Atelierは、NovelAIのプロンプト編集や画像生成の設定管理ができるWindows向けの無料アプリです。個人が開発した非公式ツールです。
+
+お使いのPCで起動した**Stable Diffusion WebUI（AUTOMATIC1111）**や**ComfyUI**にも接続できます。ブラウザを別に開かずに、Atelierの左側のタブで各画面を切り替え、そのまま操作できます。
 
 [最新版のダウンロード](https://github.com/Vashicon/NovelAI-Atelier/releases/latest)
 
